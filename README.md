@@ -96,7 +96,8 @@ Original Equipment Manufacturer Web Portals  | URL |
 ![image](https://user-images.githubusercontent.com/57064943/166515319-c82ae6c8-f252-46ad-a624-57331674d0cc.png) 
 
 ![image](https://user-images.githubusercontent.com/57064943/166515400-eef1a783-1a65-4541-affb-5542e0bb3157.png)
- ## Drivers  
+ ## Drivers
+  - [`openport-j2534 - open source multiplatform J2534 driver`](https://github.com/bisak/openport-j2534)
   - [`Tactrix Openport J2534 dll`](https://www.tactrix.com/index.php?option=com_content&view=category&layout=blog&id=38&)    
   - [`Mongoose Pro J2534 Drivers`](http://www.drewtech.com/technician/products/mongoose.html)        
   - [`Bosch J2534 PassThru Software`](https://www.boschaftermarket.com/gb/en/diagnostics/ecu-diagnosis/ecu-diagnostic-tools/euro-5-passthru/)  
@@ -282,6 +283,7 @@ Original Equipment Manufacturer Web Portals  | URL |
    - [`https://github.com/VladLupashevskyi/egs52-seed-key`](https://github.com/VladLupashevskyi/egs52-seed-key)
    - [`https://github.com/joukoy/j2534-modJY`](https://github.com/joukoy/j2534-modJY)
    - [`https://github.com/DemiRom/GM-Seed-key-Tester`](https://github.com/DemiRom/GM-Seed-key-Tester)
+   - [`GKBus - high level automotive protocol library`](https://github.com/Dante383/gkbus)
    - [``]()
    - [``]()
    - [``]()
@@ -321,7 +323,8 @@ Original Equipment Manufacturer Web Portals  | URL |
    - [`Overboost/LibreTuner - Open source engine tuning software for Mazda platforms`](https://github.com/LibreTuner/LibreTuner)      
    - [`PSA/Stellantis (Peugeot, Citroen, DS, Opel) Seed/Key Algorithm`](https://github.com/ludwig-v/psa-seedkey-algorithm)    
    - [`NisROM Tuning Suite`](https://github.com/ababook/NisROM-Tuning-Suite)      
-   - [`Ferrari Me7 ROM tool`]()  
+   - [`Ferrari Me7 ROM tool`]()
+   - [`GKFlasher - Hyundai SIMK41/SIMK43/SIM2K flasher`]
 
    
    ![image](https://user-images.githubusercontent.com/57064943/166515319-c82ae6c8-f252-46ad-a624-57331674d0cc.png)     
